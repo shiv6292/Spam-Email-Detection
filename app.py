@@ -102,11 +102,11 @@ with tab2:
 
     with col1:
         st.subheader("Confusion Matrix")
-        st.image(str(BASE / "confusion_matrix.webp"))
+        st.image(str(BASE / "confusion_matrix.png"))
 
     with col2:
         st.subheader("Important Features")
-        st.image(str(BASE / "top_features.webp"))
+        st.image(str(BASE / "top_features.png"))
 
     st.info(
         "Results are based on synthetic email data "
