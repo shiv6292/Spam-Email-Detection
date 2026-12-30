@@ -1,0 +1,29 @@
+{
+  "best_model": "logistic_regression",
+  "results": {
+    "naive_bayes": {
+      "cv_f1_mean": 0.9972,
+      "cv_f1_std": 0.0026,
+      "test_accuracy": 0.996,
+      "test_precision": 0.989,
+      "test_recall": 1.0,
+      "test_f1": 0.9944
+    },
+    "logistic_regression": {
+      "cv_f1_mean": 1.0,
+      "cv_f1_std": 0.0,
+      "test_accuracy": 1.0,
+      "test_precision": 1.0,
+      "test_recall": 1.0,
+      "test_f1": 1.0
+    },
+    "linear_svm": {
+      "cv_f1_mean": 1.0,
+      "cv_f1_std": 0.0,
+      "test_accuracy": 1.0,
+      "test_precision": 1.0,
+      "test_recall": 1.0,
+      "test_f1": 1.0
+    }
+  }
+}
